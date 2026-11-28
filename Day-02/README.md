@@ -40,7 +40,7 @@ Logical operators are used to combine or reverse boolean conditions.
 | Operator | Meaning |
 |---|---|
 | `&&` | Logical AND |
-| `||` | Logical OR |
+| `&#124;&#124;`| Logical OR |
 | `!` | Logical NOT |
 
 ### 2.4 Assignment Operators
@@ -95,7 +95,7 @@ Bitwise operators perform operations on individual bits of integer values.
 | Operator | Meaning |
 |---|---|
 | `&` | Bitwise AND |
-| `|` | Bitwise OR |
+| `&#124;` | Bitwise OR |
 | `^` | Bitwise XOR |
 | `~` | Bitwise Complement |
 
