@@ -35,13 +35,9 @@ Relational operators compare two values and return a boolean result (`true` or `
 
 ### 2.3 Logical Operators
 
-Logical operators are used to combine or reverse boolean conditions.
-
-| Operator | Meaning |
-|---|---|
-| `&&` | Logical AND |
-| `&#124;&#124;`| Logical OR |
-| `!` | Logical NOT |
+- `&&` – Logical AND
+- `||` – Logical OR
+- `!` – Logical NOT
 
 ### 2.4 Assignment Operators
 
@@ -92,12 +88,10 @@ The same works well with Pre-decrement and Post-decrement
 
 Bitwise operators perform operations on individual bits of integer values.
 
-| Operator | Meaning |
-|---|---|
-| `&` | Bitwise AND |
-| `&#124;` | Bitwise OR |
-| `^` | Bitwise XOR |
-| `~` | Bitwise Complement |
+- `&` – Bitwise AND
+- `|` – Bitwise OR
+- `^` – Bitwise XOR
+- `~` – Bitwise Complement
 
 ### 2.7 Shift Operators
 
