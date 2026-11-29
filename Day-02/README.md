@@ -69,6 +69,8 @@ Unary operators operate on a single operand.
 Pre-increment means:
 1. First, increase the variable by 1.
 2. Then, use the updated value.
+
+
 Example:
 int a=5
 int result = ++a;
@@ -77,6 +79,8 @@ int result = ++a;
 Post-increment means:
 1. First, use the current value.
 2. Then, increase the variable by 1.
+
+
 Example:
 int a=5;
 int result = a++;
