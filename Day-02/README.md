@@ -142,4 +142,4 @@ Implemented Java programs to understand:
 
 Java operators form the foundation of expression evaluation and decision-making in programming. Understanding their behavior is essential for writing efficient Java programs and solving programming problems.
 
-**Day 02 Status: Completed**
+**Day 02 Status: Completed with Operators**
