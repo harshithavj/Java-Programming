@@ -3,6 +3,7 @@ public class Day06DataTypes {
 
     public static void main(String[] args) {
 
+        //Primitive Data Types: used to store simple values and the basic built-in data types in Java
         // 1. Integer Data Types
         byte age = 20;
         short year = 2026;
@@ -31,7 +32,7 @@ public class Day06DataTypes {
 
         System.out.println("BOOLEAN: " + isJavaEasy);
 
-        // 5. Non-Primitive Data Types
+        // 5. Non-Primitive Data Types: used to store references to objects
 
         // String
         String language = "Java";
